@@ -1,0 +1,7 @@
+{
+  "name": "Webinar NR1 na Prática - Louisiane Aurora",
+  "description": "Uma plataforma educacional para gestores e profissionais de RH/SST aprenderem a implementar a NR1 e proteger empresas contra riscos psicossociais.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
